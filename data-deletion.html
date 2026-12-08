@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data deletion — ExpiredWifi</title>
+<meta name="description" content="How to revoke the ExpiredWifi application's access to TikTok, YouTube or Instagram and have its data deleted.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="ExpiredWifi home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L22 20 L2 20 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      ExpiredWifi
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="data-deletion.html" aria-current="page">Data deletion</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <p class="eyebrow">Your data</p>
+  <h1>Data deletion and revoking access</h1>
+  <p class="meta">Last updated 8 December 2026</p>
+
+  <p>The ExpiredWifi application connects only to the ExpiredWifi creator's own accounts and stores its data only on the creator's computer (see the <a href="privacy.html">Privacy Policy</a>). This page explains how access can be revoked and how stored data is deleted.</p>
+
+  <h2>Request deletion by email</h2>
+  <p>Anyone may ask us to delete data the app holds about them. Email <a href="mailto:expiredwifi@gmail.com?subject=Data%20deletion%20request">expiredwifi@gmail.com</a> with the subject “Data deletion request” and the platform and account name concerned. We confirm by email within 30 days, once the data has been deleted. Because the app does not collect data about viewers or other users, in most cases the answer will be that no data about you exists, and we will tell you so.</p>
+
+  <h2>Revoke the app's access on each platform</h2>
+  <p>Revoking access stops the app from using a platform immediately. The platform invalidates the token; the app can no longer upload or read statistics.</p>
+
+  <h3>TikTok</h3>
+  <ol class="steps">
+    <li>Open the TikTok app and go to <strong>Profile</strong>.</li>
+    <li>Tap the menu (☰), then <strong>Settings and privacy</strong>.</li>
+    <li>Open <strong>Security and permissions</strong> (on some versions: <strong>Security</strong>), then <strong>Apps and services</strong>.</li>
+    <li>Select the ExpiredWifi app and tap <strong>Remove access</strong>.</li>
+  </ol>
+  <p class="meta">Menu labels differ slightly between TikTok versions. Removing access is done in the TikTok mobile app.</p>
+
+  <h3>YouTube (Google)</h3>
+  <ol class="steps">
+    <li>Open <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> while signed in to the Google account that owns the channel.</li>
+    <li>Select the ExpiredWifi app and choose <strong>Delete all connections</strong> / <strong>Remove access</strong>.</li>
+  </ol>
+
+  <h3>Instagram (Meta)</h3>
+  <ol class="steps">
+    <li>On Facebook, open <strong>Settings &amp; privacy → Settings → Business integrations</strong> (or <strong>Apps and websites</strong>), select the app and choose <strong>Remove</strong>.</li>
+    <li>On Instagram, open <strong>Settings → Website permissions → Apps and websites</strong>, select the app and choose <strong>Remove</strong>.</li>
+  </ol>
+
+  <h2>What gets deleted, and how</h2>
+  <p>When access is revoked or a deletion request is received, the operator deletes the corresponding data from the computer that runs the app:</p>
+  <ol class="steps">
+    <li><strong>Access tokens:</strong> the encrypted token file for that platform is deleted from the local secrets folder, so no credential remains.</li>
+    <li><strong>Profile and statistics:</strong> the connected account's basic profile, the stored publish IDs and every statistic recorded for that platform are deleted from the local database.</li>
+    <li><strong>App credentials:</strong> if a platform is being disconnected permanently, its client key and secret are removed from the local configuration.</li>
+    <li><strong>Confirmation:</strong> the requester receives an email confirming what was deleted.</li>
+  </ol>
+  <p>Videos that have already been published live on the platform itself. To remove a published video, delete it on TikTok, YouTube or Instagram, or email us with the link and we will remove it.</p>
+
+  <h2>Backups</h2>
+  <p>The app keeps no cloud backups. Any local backup copy containing deleted data is deleted at the same time.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:expiredwifi@gmail.com">expiredwifi@gmail.com</a></p>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 ExpiredWifi</span>
+    <ul>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Service</a></li>
+      <li><a href="data-deletion.html">Data deletion</a></li>
+      <li><a href="mailto:expiredwifi@gmail.com">expiredwifi@gmail.com</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
